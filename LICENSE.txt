@@ -2,17 +2,19 @@ Copyright (c) 2026 Walter Evans Branstetter
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this engine and associated files (the "Work"), to use, copy, modify, and
-distribute the Work for non-commercial purposes only, subject to the following
-conditions:
+distribute the Work—as well as any games, applications, or projects created 
+using the Work ("User Projects")—for non-commercial purposes only, subject to 
+the following conditions:
 
 1. Attribution: The above copyright notice and this permission notice shall be
-   included in all copies or substantial portions of the Work.
+   included in all copies or substantial portions of the Work and in the
+   documentation or credits of any User Projects.
 2. Non-Commercial Use Only: You may not sell, license, monetize, or use the
-   Work for commercial purposes without prior written permission from the
-   copyright holder(s).
+   Work or any User Projects for commercial purposes without prior written
+   permission from the copyright holder(s).
 3. Right of Revocation & Takedown: This license is revocable. The copyright
    holder(s) reserve the right to revoke this permission and require the
-   removal or takedown of any public distribution or derivative of the Work at
-   any time and for any reason upon notice.
+   removal or takedown of any public distribution of the Work, derivatives of
+   the Work, or User Projects at any time and for any reason upon notice.
 
 THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
