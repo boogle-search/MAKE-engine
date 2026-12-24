@@ -1,7 +1,7 @@
 Copyright (c) 2026 Walter Evans Branstetter
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this map and associated files (the "Work"), to use, copy, modify, and
+of this engine and associated files (the "Work"), to use, copy, modify, and
 distribute the Work for non-commercial purposes only, subject to the following
 conditions:
 
